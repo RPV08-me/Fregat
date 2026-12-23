@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="/images/корабль2.png" type="image/x-icon">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="stylesheet" href="/css/reglog.css">
+    <title>Регистрация</title>
+</head>
+<body>
+    <header>
+        <img src="/images/корабль.png" alt="Лого">
+        <div class="links">
+            <ul>
+               <li><a href="/html/main.html">Главная</a></li>
+               <li><a href="/html/reg.html">Регистрация/Авторизация</a></li>
+                <li><a href="/html/account.html">Личный кабинет</a></li>
+            </ul>
+        </div>
+        <div class="search">
+            <input type="text" placeholder="Поиск" class="searchinp">
+            <button class="searchbtn">
+                <img src="/images/Лупа.png" alt="Поиск">
+            </button>
+        </div>
+    </header>
+     <section class="auth">
+        <div class="auth_card">
+            <h2 class="auth_title">Регистрация</h2>
+            <p class="auth_subtitle">Создайте аккаунт, чтобы оформлять заказы и отслеживать их статус</p>
+
+            <form class="auth_form" id="registerForm">
+                <div class="auth_field">
+                    <label class="auth_label" for="regSurname">Фамилия</label>
+                    <input type="text" id="regSurname" class="auth_input" placeholder="Иванов" required>
+                </div>
+
+                <div class="auth_field">
+                    <label class="auth_label" for="regName">Имя</label>
+                    <input type="text" id="regName" class="auth_input" placeholder="Иван" required>
+                </div>
+
+                <div class="auth_field">
+                    <label class="auth_label" for="regPatronymic">Отчество</label>
+                    <input type="text" id="regPatronymic" class="auth_input" placeholder="Иванович">
+                </div>
+
+                <div class="auth_field">
+                    <label class="auth_label" for="regEmail">Почта</label>
+                    <input type="email" id="regEmail" class="auth_input" placeholder="example@mail.ru" required>
+                </div>
+
+                <div class="auth_field">
+                    <label class="auth_label" for="regPhone">Номер телефона</label>
+                    <input type="tel" id="regPhone" class="auth_input" placeholder="+7 (999) 123-45-67" required>
+                </div>
+
+                <div class="auth_field">
+                    <label class="auth_label" for="regPassword">Пароль</label>
+                    <input type="password" id="regPassword" class="auth_input" placeholder="Не менее 6 символов" minlength="6" required>
+                </div>
+
+                <button type="submit" class="auth_submit">Зарегистрироваться</button>
+
+                <p class="auth_link">
+                    Уже есть аккаунт? <a href="login.html">Войти</a>
+                </p>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footel">
+            <img src="/images/51.png" alt="Телефон1">
+            <p>+73532305207</p>
+        </div>
+        <img src="/images/корабль.png" alt="Лого">
+        <div class="footel">
+            <img src="/images/51.png" alt="Телефон2">
+            <p>+73532305277</p>
+        </div>
+    </footer>
+
+    <div class="notification" id="notification">
+        <p class="notificationtext" id="notificationText">Сообщение</p>
+        <button class="notificationclose" onclick="closeNotification()">×</button>
+    </div>
+
+    <script src="/js/second.js"></script>
+</body>
+</html>

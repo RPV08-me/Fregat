@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="/images/корабль2.png" type="image/x-icon">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="stylesheet" href="/css/second.css">
+    <title>Сувиниры</title>
+</head>
+<body>
+    <header>
+        <img src="/images/корабль.png" alt="Лого">
+         <div class="links">
+          <ul>
+               <li><a href="/html/main.html">Главная</a></li>
+               <li><a href="/html/reg.html">Регистрация/Авторизация</a></li>
+                <li><a href="/html/account.html">Личный кабинет</a></li>
+            </ul>
+        </div>
+        <div class="search">
+            <input type="text" placeholder="Поиск" class="searchinp">
+            <button class="searchbtn">
+            <img src="/images/Лупа.png" alt="Поиск"></button>
+        </div>
+    </header>
+    <section class="about">
+        <h2>Сувенирная продукция</h2>
+        <div class="aboutimg">
+            <img src="/images/61.png" alt="Вымпел">
+            <img src="/images/62.png" alt="Набор">
+            <img src="/images/63.png" alt="Кепки">
+        </div>
+        <div class="aboutimg">
+            <img src="/images/64.png" alt="Кубки">
+            <img src="/images/65.png" alt="Пакеты">
+            <img src="/images/66.png" alt="Футболка">
+        </div>
+        <div class="about_text">
+        <p class="about_lead">
+            <strong>Рекламно-сувенирная продукция</strong> — это вид изделий, используемых в качестве подарков, призов, раздаточных материалов в рекламных кампаниях, а также в виде корпоративных и бизнес-сувениров, чаще всего с нанесением логотипа или фирменного стиля заказчика на самом продукте или его упаковке. Часто в аналогичном контексте употребляются термины <em>промоподарки, промосувениры, бизнес-подарки, корпоративный мерч…</em>
+        </p>
+
+        <h3 class="about_subtitle">История</h3>
+        <p>Традиционно считается, что первым рекламным сувениром был памятный значок, выпущенный в <strong>1789 году</strong>, чтобы отметить избрание Джорджа Вашингтона первым президентом только что сформированных Соединенных Штатов Америки.</p>
+
+        <h3 class="about_subtitle">Ассортимент</h3>
+        <p>В современном мире ассортимент сувенирной продукции бесконечен. Всё то, что можно взять в руки, и на чем есть поверхность, пригодная для нанесения изображения или текста, потенциально является сувениром.</p>
+        <ul class="about_list">
+            <li>Магнит сувенирный</li>
+            <li>Значок закатной</li>
+            <li>Значок заливной (оптический, смола)</li>
+            <li>Значок штампованный (рельеф, индивидуальный дизайн)</li>
+            <li>Брелок в разном исполнении</li>
+        </ul>
+
+        <h3 class="about_subtitle">Материалы и изделия</h3>
+        <p>Сувениры — материал <strong>стекло, керамика, дерево, металл</strong>.</p>
+        <ul class="about_list about_list_grid">
+            <li>Кружка или тарелка с нанесённым изображением</li>
+            <li>Термос с индивидуальным оформлением</li>
+            <li>Плакетка памятная или поздравительная</li>
+            <li>Кастомизированная канцелярия</li>
+            <li>Часы настенные или настольные</li>
+            <li>Сувенирные пазлы</li>
+        </ul>
+
+        <h3 class="about_subtitle">Технологии</h3>
+        <p>Для оформления подарков <strong>лазерная гравировка, сублимация или заливка оптической смолой</strong> — идеальные технологические решения для изготовления памятной шильды или таблички.</p>
+
+        <p class="about_final">
+            Не только это, но и многое другое мы готовы предложить Вам.<br>
+            Рекламно-производственная компания <strong>«ФРЕГАТ»</strong> готова воплотить Ваши представления или свои видения о сувенире в жизнь.
+        </p>
+    </div>
+    </section>
+    <section class="calculator">
+    <div class="calculator1">
+        <h2 class="calctitle">Калькулятор</h2>
+        <div class="calcform">
+            <select class="calcselect" id="calcType">
+                <option value="1000">Вид</option>
+                <option value="1000">Одежда (1000 руб)</option>
+                <option value="1500">Канцелярия (1500 руб)</option>
+                <option value="800">Значок (800 руб)</option>
+                <option value="2000">Кубок (2000 руб)</option>
+            </select>
+            
+            <select class="calcselect" id="calcComplexity">
+                <option value="1">Сложность дизайна</option>
+                <option value="1">Низкая</option>
+                <option value="1.5">Средняя</option>
+                <option value="2">Высокая</option>
+            </select>
+            
+            <div class="calccounter">
+                <button class="calcbtn" onclick="changeComplexity(-1)">−</button>
+                <span class="calcvalue" id="complexityValue">0</span>
+                <button class="calcbtn" onclick="changeComplexity(1)">+</button>
+            </div>
+            
+            <button class="calccalculate" onclick="calculateTotal()">Рассчитать</button>
+            
+            <div class="calctotal">
+                Итого: <span class="calcprice" id="totalPrice">0 руб</span>
+            </div>
+        </div>
+    </div>
+    <button class="calcorder" onclick="orderSubmit()">Оформить</button>
+    </section>
+    <footer>
+   <div class="footel">
+        <img src="/images/51.png" alt="Телефон1">
+        <p>+73532305207</p>
+    </div>
+    <img src="/images/корабль.png" alt="Лого">
+    <div class="footel">
+        <img src="/images/51.png" alt="Телефон2">
+        <p>+73532305277</p>
+    </div> 
+</footer>
+<div class="modaloverlay" id="modalOverlay">
+    <div class="modal modalorder" id="modalOrder">
+        <h2 class="modaltitle">Заявка</h2>
+
+        <div class="modal_summary" id="modalSummary">
+            <div class="modal_summary_row">
+                <span class="modal_summary_key">Вид</span>
+                <span class="modal_summary_val" id="summaryType">—</span>
+            </div>
+            <div class="modal_summary_row">
+                <span class="modal_summary_key">Сложность</span>
+                <span class="modal_summary_val" id="summaryComplexity">—</span>
+            </div>
+            <div class="modal_summary_row">
+                <span class="modal_summary_key">Количество</span>
+                <span class="modal_summary_val" id="summaryQuantity">—</span>
+            </div>
+        </div>
+
+        <form class="modalform" id="orderForm">
+            <div class="modalfield">
+                <input type="text" id="surname" placeholder="Фамилия" required>
+            </div>
+            <div class="modalfield">
+                <input type="tel" id="phone" placeholder="Номер телефона" required>
+            </div>
+            <button type="submit" class="modalsubmit">Оформить</button>
+        </form>
+    </div>
+</div>
+<div class="modaloverlay" id="modalSuccess">
+    <div class="modal modalsuccess">
+        <p class="modalsuccess_top">Спасибо за оставленную заявку.</p>
+        <div class="modalgif">
+            <img src="/images/корабль2.png" alt="Фрегат">
+        </div>
+        <p class="modalsuccess_bottom">С вами свяжутся в ближайшее время.</p>
+    </div>
+</div>
+<div class="notification" id="notification">
+    <p class="notificationtext" id="notificationText">Сообщение</p>
+    <button class="notificationclose" onclick="closeNotification()">×</button>
+</div>
+    <script src="/js/second.js"></script>
+</body>
+</html>

@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="/images/корабль2.png" type="image/x-icon">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="stylesheet" href="/css/admin.css">
+    <title>Админ-панель</title>
+</head>
+<body>
+     <header>
+        <img src="/images/корабль.png" alt="Лого">
+        <div class="links">
+            <ul>
+               <li><a href="/html/main.html">Главная</a></li>
+               <li><a href="/html/reg.html">Регистрация/Авторизация</a></li>
+                <li><a href="/html/account.html">Личный кабинет</a></li>
+            </ul>
+        </div>
+        <div class="search">
+            <input type="text" placeholder="Поиск" class="searchinp">
+            <button class="searchbtn">
+                <img src="/images/Лупа.png" alt="Поиск">
+            </button>
+        </div>
+    </header>
+    <section class="admin">
+        <div class="admin_wrap">
+            <div class="admin_head">
+                <h2 class="admin_title">Админ-панель</h2>
+                <a href="login.html" class="admin_logout">Выйти</a>
+            </div>
+            <div class="admin_card">
+                <div class="admin_card_head">
+                    <h3 class="admin_card_title">Пользователи</h3>
+                    <button class="admin_add_btn" id="addUserBtn">+ Добавить пользователя</button>
+                </div>
+                <div class="admin_table_wrap">
+                    <table class="admin_table">
+                        <thead>
+                            <tr>
+                                <th>Фамилия</th>
+                                <th>Имя</th>
+                                <th>Отчество</th>
+                                <th>Почта</th>
+                                <th>Телефон</th>
+                                <th>Действие</th>
+                            </tr>
+                        </thead>
+                        <tbody id="usersBody">
+    <tr>
+        <td>Иванов</td>
+        <td>Иван</td>
+        <td>Иванович</td>
+        <td>ivanov@mail.ru</td>
+        <td>+7 (999) 123-45-67</td>
+        <td><button class="admin_del_btn">Удалить</button></td>
+    </tr>
+</tbody>
+                    </table>
+                </div>
+                <p class="admin_empty" id="usersEmpty">Пользователей пока нет.</p>
+            </div>
+            <div class="admin_card">
+                <div class="admin_card_head">
+                    <h3 class="admin_card_title">Поступившие заказы</h3>
+                    <span class="admin_count" id="countSent">1</span>
+                </div>
+                <div class="admin_table_wrap">
+                    <table class="admin_table">
+                        <thead>
+                            <tr>
+                                <th>№</th>
+                                <th>Услуга</th>
+                                <th>Сложность</th>
+                                <th>Кол-во</th>
+                                <th>Статус</th>
+                                <th>Действие</th>
+                            </tr>
+                        </thead>
+                        <tbody id="sentBody">
+    <tr>
+        <td>1001</td>
+        <td>Сувенирная продукция</td>
+        <td>Низкая</td>
+        <td>1</td>
+        <td><span class="admin_status admin_status_sent">Отправлен</span></td>
+        <td>
+            <select class="admin_select">
+                <option value="sent" selected>Отправлен</option>
+                <option value="progress">Делается</option>
+                <option value="done">Готов</option>
+            </select>
+        </td>
+    </tr>
+</tbody>
+                    </table>
+                </div>
+                <p class="admin_empty" id="sentEmpty">Поступивших заказов нет.</p>
+            </div>
+            <div class="admin_card">
+                <div class="admin_card_head">
+                    <h3 class="admin_card_title">Заказы в работе</h3>
+                    <span class="admin_count" id="countProgress">1</span>
+                </div>
+                <div class="admin_table_wrap">
+                    <table class="admin_table">
+                        <thead>
+                            <tr>
+                                <th>№</th>
+                                <th>Услуга</th>
+                                <th>Сложность</th>
+                                <th>Кол-во</th>
+                                <th>Статус</th>
+                                <th>Действие</th>
+                            </tr>
+                        </thead>
+                        <tbody id="progressBody">
+                            <tr>
+        <td>1002</td>
+        <td>Стенды, вывески, банеры</td>
+        <td>Средняя</td>
+        <td>2</td>
+        <td><span class="admin_status admin_status_progress">Делается</span></td>
+        <td>
+            <select class="admin_select">
+                <option value="sent">Отправлен</option>
+                <option value="progress" selected>Делается</option>
+                <option value="done">Готов</option>
+            </select>
+        </td>
+    </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p class="admin_empty" id="progressEmpty">Заказов в работе нет.</p>
+            </div>
+            <div class="admin_card">
+                <div class="admin_card_head">
+                    <h3 class="admin_card_title">Выполненные заказы</h3>
+                    <span class="admin_count" id="countDone">1</span>
+                </div>
+                <div class="admin_table_wrap">
+                    <table class="admin_table">
+                        <thead>
+                            <tr>
+                                <th>№</th>
+                                <th>Услуга</th>
+                                <th>Сложность</th>
+                                <th>Кол-во</th>
+                                <th>Статус</th>
+                                <th>Действие</th>
+                            </tr>
+                        </thead>
+                        <tbody id="doneBody">
+                            <tr>
+        <td>1003</td>
+        <td>Полиграфическая продукция</td>
+        <td>Высокая</td>
+        <td>1</td>
+        <td><span class="admin_status admin_status_done">Готов</span></td>
+        <td>
+            <select class="admin_select">
+                <option value="sent">Отправлен</option>
+                <option value="progress">Делается</option>
+                <option value="done" selected>Готов</option>
+            </select>
+        </td>
+    </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p class="admin_empty" id="doneEmpty">Выполненных заказов нет.</p>
+            </div>
+        </div>
+    </section>
+    <div class="admin_modal_overlay" id="userModal">
+        <div class="admin_modal">
+            <h3 class="admin_modal_title">Новый пользователь</h3>
+            <form class="admin_form" id="userForm">
+                <div class="admin_field">
+                    <label class="admin_label" for="newSurname">Фамилия</label>
+                    <input type="text" id="newSurname" class="admin_input" required>
+                </div>
+                <div class="admin_field">
+                    <label class="admin_label" for="newName">Имя</label>
+                    <input type="text" id="newName" class="admin_input" required>
+                </div>
+                <div class="admin_field">
+                    <label class="admin_label" for="newPatronymic">Отчество</label>
+                    <input type="text" id="newPatronymic" class="admin_input">
+                </div>
+                <div class="admin_field">
+                    <label class="admin_label" for="newEmail">Почта</label>
+                    <input type="email" id="newEmail" class="admin_input" required>
+                </div>
+                <div class="admin_field">
+                    <label class="admin_label" for="newPhone">Телефон</label>
+                    <input type="tel" id="newPhone" class="admin_input" required>
+                </div>
+                <div class="admin_modal_actions">
+                    <button type="button" class="admin_cancel_btn" id="cancelUserBtn">Отмена</button>
+                    <button type="submit" class="admin_save_btn">Сохранить</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footel">
+            <img src="/images/51.png" alt="Телефон1">
+            <p>+73532305207</p>
+        </div>
+        <img src="/images/корабль.png" alt="Лого">
+        <div class="footel">
+            <img src="/images/51.png" alt="Телефон2">
+            <p>+73532305277</p>
+        </div>
+    </footer>
+
+    <div class="notification" id="notification">
+        <p class="notificationtext" id="notificationText">Сообщение</p>
+        <button class="notificationclose" onclick="closeNotification()">×</button>
+    </div>
+
+    <script src="/js/admin.js"></script>
+</body>
+</html>

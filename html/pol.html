@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="/images/корабль2.png" type="image/x-icon">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="stylesheet" href="/css/second.css">
+    <title>Полиграфия</title>
+</head>
+<body>
+    <header>
+        <img src="/images/корабль.png" alt="Лого">
+         <div class="links">
+          <ul>
+               <li><a href="/html/main.html">Главная</a></li>
+               <li><a href="/html/reg.html">Регистрация/Авторизация</a></li>
+                <li><a href="/html/account.html">Личный кабинет</a></li>
+            </ul>
+        </div>
+        <div class="search">
+            <input type="text" placeholder="Поиск" class="searchinp">
+            <button class="searchbtn">
+            <img src="/images/Лупа.png" alt="Поиск"></button>
+        </div>
+    </header>
+    <section class="about">
+        <h2>Полиграфическая продукция</h2>
+        <div class="aboutimg">
+            <img src="/images/81.png">
+            <img src="/images/82.png">
+            <img src="/images/83.png">
+        </div>
+        <div class="aboutimg">
+            <img src="/images/84.png">
+            <img src="/images/85.png">
+            <img src="/images/86.png">
+        </div>
+        <div class="about_text">
+    <p class="about_lead">
+        РПК <strong>«ФРЕГАТ»</strong> выпускает несколько групп полиграфической продукции.
+    </p>
+
+    <h3 class="about_subtitle">Представительская</h3>
+    <ul class="about_list about_list_grid">
+        <li>Визитки</li>
+        <li>Папки</li>
+        <li>Блокноты</li>
+        <li>Ежедневники</li>
+        <li>Конверты</li>
+        <li>Поздравительные и пригласительные открытки</li>
+        <li>Поздравительные адреса</li>
+        <li>Дипломы и грамоты</li>
+        <li>Фирменные бланки</li>
+    </ul>
+
+    <h3 class="about_subtitle">Книжно-журнальная</h3>
+    <ul class="about_list">
+        <li>Книги</li>
+        <li>Учебники</li>
+        <li>Журналы</li>
+        <li>Памятки</li>
+        <li>Инструкции</li>
+    </ul>
+
+    <h3 class="about_subtitle">Рекламная</h3>
+    <ul class="about_list">
+        <li>Листовки</li>
+        <li>Каталоги</li>
+        <li>Плакаты</li>
+        <li>Афиши</li>
+        <li>Постеры</li>
+        <li>и многое другое</li>
+    </ul>
+
+    <h3 class="about_subtitle">Календарная</h3>
+    <p>
+        Календари разного вида. Элементы дополнительного оформления представительской полиграфии делают календарь более презентабельным. Мы предлагаем:
+    </p>
+    <ul class="about_list about_list_grid">
+        <li>Фольгирование полное и выборочное</li>
+        <li>Ламинирование и выборочное глянцевание</li>
+        <li>Тиснение</li>
+        <li>Лазерную гравировку</li>
+    </ul>
+
+    <h3 class="about_subtitle">Наименования продукции</h3>
+    <ul class="about_list about_list_grid">
+        <li>Визитки, буклеты</li>
+        <li>Удостоверения, ведомственные журналы, книги учёта</li>
+        <li>Поздравительные и пригласительные открытки и адреса</li>
+        <li>Дипломы, грамоты</li>
+        <li>Блокноты, бланки, листовки</li>
+        <li>Меню баров и ресторанов</li>
+        <li>Календари всех видов</li>
+        <li>Этикетки и многое другое…</li>
+    </ul>
+
+    <p class="about_final">
+        РПК <strong>«ФРЕГАТ»</strong> — полиграфия для бизнеса и представительских задач.
+    </p>
+</div>
+    </section>
+    <section class="calculator">
+    <div class="calculator1">
+        <h2 class="calctitle">Калькулятор</h2>
+        <div class="calcform">
+            <select class="calcselect" id="calcType">
+                <option value="1000">Вид</option>
+                <option value="1000">Календарь (1000 руб)</option>
+                <option value="1500">Журнал (1500 руб)</option>
+                <option value="800">Визитка (800 руб)</option>
+                <option value="2000">Пропуск (2000 руб)</option>
+            </select>
+            
+            <select class="calcselect" id="calcComplexity">
+                <option value="1">Сложность дизайна</option>
+                <option value="1">Низкая</option>
+                <option value="1.5">Средняя</option>
+                <option value="2">Высокая</option>
+            </select>
+            
+            <div class="calccounter">
+                <button class="calcbtn" onclick="changeComplexity(-1)">−</button>
+                <span class="calcvalue" id="complexityValue">0</span>
+                <button class="calcbtn" onclick="changeComplexity(1)">+</button>
+            </div>
+            
+            <button class="calccalculate" onclick="calculateTotal()">Рассчитать</button>
+            
+            <div class="calctotal">
+                Итого: <span class="calcprice" id="totalPrice">0 руб</span>
+            </div>
+        </div>
+    </div>
+    <button class="calcorder" onclick="orderSubmit()">Оформить</button>
+    </section>
+    <footer>
+   <div class="footel">
+        <img src="/images/51.png" alt="Телефон1">
+        <p>+73532305207</p>
+    </div>
+    <img src="/images/корабль.png" alt="Лого">
+    <div class="footel">
+        <img src="/images/51.png" alt="Телефон2">
+        <p>+73532305277</p>
+    </div> 
+</footer>
+<div class="modaloverlay" id="modalOverlay">
+    <div class="modal modalorder" id="modalOrder">
+        <h2 class="modaltitle">Заявка</h2>
+
+        <div class="modal_summary" id="modalSummary">
+            <div class="modal_summary_row">
+                <span class="modal_summary_key">Вид</span>
+                <span class="modal_summary_val" id="summaryType">—</span>
+            </div>
+            <div class="modal_summary_row">
+                <span class="modal_summary_key">Сложность</span>
+                <span class="modal_summary_val" id="summaryComplexity">—</span>
+            </div>
+            <div class="modal_summary_row">
+                <span class="modal_summary_key">Количество</span>
+                <span class="modal_summary_val" id="summaryQuantity">—</span>
+            </div>
+        </div>
+
+        <form class="modalform" id="orderForm">
+            <div class="modalfield">
+                <input type="text" id="surname" placeholder="Фамилия" required>
+            </div>
+            <div class="modalfield">
+                <input type="tel" id="phone" placeholder="Номер телефона" required>
+            </div>
+            <button type="submit" class="modalsubmit">Оформить</button>
+        </form>
+    </div>
+</div>
+<div class="modaloverlay" id="modalSuccess">
+    <div class="modal modalsuccess">
+        <p class="modalsuccess_top">Спасибо за оставленную заявку.</p>
+        <div class="modalgif">
+            <img src="/images/корабль2.png" alt="Фрегат">
+        </div>
+        <p class="modalsuccess_bottom">С вами свяжутся в ближайшее время.</p>
+    </div>
+</div>
+<div class="notification" id="notification">
+    <p class="notificationtext" id="notificationText">Сообщение</p>
+    <button class="notificationclose" onclick="closeNotification()">×</button>
+</div>
+    <script src="/js/second.js"></script>
+</body>
+</html>

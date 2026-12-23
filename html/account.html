@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="/images/корабль2.png" type="image/x-icon">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="stylesheet" href="/css/account.css">
+    <title>Личный кабинет</title>
+</head>
+<body>
+    <header>
+        <img src="/images/корабль.png" alt="Лого">
+        <div class="links">
+            <ul>
+               <li><a href="/html/main.html">Главная</a></li>
+               <li><a href="/html/reg.html">Регистрация/Авторизация</a></li>
+                <li><a href="/html/account.html">Личный кабинет</a></li>
+            </ul>
+        </div>
+        <div class="search">
+            <input type="text" placeholder="Поиск" class="searchinp">
+            <button class="searchbtn">
+                <img src="/images/Лупа.png" alt="Поиск">
+            </button>
+        </div>
+    </header>
+    <div class="profile_grid">
+                <div class="profile_card">
+                    <h3 class="profile_card_title">Мои данные</h3>
+                    <div class="profile_data">
+                        <div class="profile_row">
+                            <span class="profile_key">Фамилия</span>
+                            <span class="profile_val" id="userSurname">—</span>
+                        </div>
+                        <div class="profile_row">
+                            <span class="profile_key">Имя</span>
+                            <span class="profile_val" id="userName">—</span>
+                        </div>
+                        <div class="profile_row">
+                            <span class="profile_key">Отчество</span>
+                            <span class="profile_val" id="userPatronymic">—</span>
+                        </div>
+                        <div class="profile_row">
+                            <span class="profile_key">Почта</span>
+                            <span class="profile_val" id="userEmail">—</span>
+                        </div>
+                        <div class="profile_row">
+                            <span class="profile_key">Телефон</span>
+                            <span class="profile_val" id="userPhone">—</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="profile_card">
+                    <h3 class="profile_card_title">Статистика заказов</h3>
+                    <div class="profile_stats">
+                        <div class="profile_stat">
+                            <span class="profile_stat_num" id="statTotal">1</span>
+                            <span class="profile_stat_label">Всего</span>
+                        </div>
+                        <div class="profile_stat">
+                            <span class="profile_stat_num" id="statSent">0</span>
+                            <span class="profile_stat_label">Отправлен</span>
+                        </div>
+                        <div class="profile_stat">
+                            <span class="profile_stat_num" id="statProgress">1</span>
+                            <span class="profile_stat_label">Делается</span>
+                        </div>
+                        <div class="profile_stat">
+                            <span class="profile_stat_num" id="statDone">0</span>
+                            <span class="profile_stat_label">Готов</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="profile_card profile_orders_card">
+                <h3 class="profile_card_title">Мои заказы</h3>
+
+                <div class="profile_filters">
+                    <button class="profile_filter active" data-filter="all">Все</button>
+                    <button class="profile_filter" data-filter="sent">Отправлен</button>
+                    <button class="profile_filter" data-filter="progress">Делается</button>
+                    <button class="profile_filter" data-filter="done">Готов</button>
+                </div>
+
+                <div class="profile_orders" id="ordersList">
+                    <div class="profile_order profile_order_progress">
+        <div>
+            <div class="profile_order_name">Сувенирная продукция</div>
+            <div class="profile_order_meta">Заказ №1</div>
+        </div>
+        <div class="profile_order_cell">
+            <span>Сложность</span>
+            Средняя
+        </div>
+        <div class="profile_order_cell">
+            <span>Кол-во</span>
+            1
+        </div>
+        <div class="profile_order_cell">
+            <span>Статус</span>
+            <span class="profile_status profile_status_progress">Делается</span>
+        </div>
+    </div>
+                </div>
+
+                <p class="profile_empty" id="ordersEmpty">Заказов пока нет. Оформите первый на странице услуг.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footel">
+            <img src="/images/51.png" alt="Телефон1">
+            <p>+73532305207</p>
+        </div>
+        <img src="/images/корабль.png" alt="Лого">
+        <div class="footel">
+            <img src="/images/51.png" alt="Телефон2">
+            <p>+73532305277</p>
+        </div>
+    </footer>
+
+    <div class="notification" id="notification">
+        <p class="notificationtext" id="notificationText">Сообщение</p>
+        <button class="notificationclose" onclick="closeNotification()">×</button>
+    </div>
+
+    <script src="/js/account.js"></script>
+</body>
+</html>
