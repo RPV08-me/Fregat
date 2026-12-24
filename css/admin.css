@@ -692,21 +692,29 @@ footer img:hover {
         padding: 26px 22px;
     }
 
-    footer {
-        gap: 36px;
-        padding: 12px 18px;
+   footer {
+        gap: 24px;
+        padding: 14px 16px;
+        flex-wrap: wrap;
     }
 
     footer img {
-        width: 52px;
+        width: 54px;
+    }
+
+    .footel {
+        gap: 10px;
+        margin-bottom: 0;
     }
 
     .footel img {
-        width: 30px;
+        width: 28px;
+        padding-right: 6px;
     }
 
     .footel p {
-        font-size: 17px;
+        font-size: 18px;
+        line-height: 1.25;
     }
 
     .notification {
@@ -715,6 +723,38 @@ footer img:hover {
         padding: 15px 20px;
         font-size: 14px;
     }
+}
+
+.admin_modal_confirm {
+    max-width: 420px;
+    text-align: center;
+}
+
+.admin_confirm_icon {
+    width: 56px;
+    height: 56px;
+    margin: 0 auto 16px;
+    border-radius: 50%;
+    background: rgba(174, 195, 212, 0.12);
+    color: #1c9be0;
+    font-size: 32px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    line-height: 1;
+    box-shadow: 0 0 0 6px rgba(192, 57, 43, 0.06);
+}
+
+.admin_confirm_text {
+    font-size: 15px;
+    color: #5a7a8c;
+    line-height: 1.5;
+    margin: 0 0 18px;
+}
+
+.admin_delete_confirm_btn {
+    background: #46a8ea 0%;
 }
 
 @media (max-width: 480px) {
@@ -792,19 +832,21 @@ footer img:hover {
         padding: 12px 14px;
     }
 
-    .footel {
-        flex-direction: column;
+   .footel {
+        flex-direction: row;
         align-items: center;
-        text-align: center;
-        gap: 6px;
+        text-align: left;
+        gap: 8px;
+    }
+
+    .footel img {
+        width: 24px;
+        padding-right: 0;
     }
 
     .footel p {
         font-size: 15px;
-    }
-
-    footer img {
-        width: 44px;
+        line-height: 1.2;
     }
 
     .notification {

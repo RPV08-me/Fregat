@@ -223,7 +223,19 @@
         <p class="notificationtext" id="notificationText">Сообщение</p>
         <button class="notificationclose" onclick="closeNotification()">×</button>
     </div>
-
+    <div class="admin_modal_overlay" id="deleteModal">
+    <div class="admin_modal admin_modal_confirm">
+        <div class="admin_confirm_icon">!</div>
+        <h3 class="admin_modal_title">Удалить пользователя?</h3>
+        <p class="admin_confirm_text" id="deleteModalText">
+            Пользователь будет удалён без возможности восстановления.
+        </p>
+        <div class="admin_modal_actions">
+            <button type="button" class="admin_cancel_btn" id="cancelDeleteBtn">Отмена</button>
+            <button type="button" class="admin_save_btn admin_delete_confirm_btn" id="confirmDeleteBtn">Удалить</button>
+        </div>
+    </div>
+</div>
     <script src="/js/admin.js"></script>
 </body>
 </html>

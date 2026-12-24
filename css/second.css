@@ -610,15 +610,8 @@ footer img:hover {
 }
 
 .modalgif img {
-    width: 240px;
-    height: auto;
-    max-width: 100%;
+    width: 100px;
     display: block;
-    transition: transform 0.4s ease;
-}
-
-.modalgif img:hover {
-    transform: scale(1.05);
 }
 
 .modalsuccess_bottom {
@@ -628,13 +621,6 @@ footer img:hover {
     line-height: 1.35;
     margin: 0;
     letter-spacing: 0.2px;
-}
-
-.modalgif img {
-    max-width: 100%;
-    height: 700px;
-    display: block;
-    margin: 0 auto;
 }
 
 .notification {
@@ -843,20 +829,28 @@ footer img:hover {
     }
     
     footer {
-        gap: 40px;
-        padding: 15px 20px;
+        gap: 24px;
+        padding: 14px 16px;
+        flex-wrap: wrap;
     }
-    
+
     footer img {
-        width: 70px;
+        width: 54px;
     }
-    
+
+    .footel {
+        gap: 10px;
+        margin-bottom: 0;
+    }
+
     .footel img {
-        width: 40px;
+        width: 28px;
+        padding-right: 6px;
     }
-    
+
     .footel p {
-        font-size: 20px;
+        font-size: 18px;
+        line-height: 1.25;
     }
     
     .modal {
@@ -977,20 +971,21 @@ footer img:hover {
         max-width: 200px;
     }
     
-    footer {
-        flex-direction: column;
-        gap: 20px;
-        align-items: center;
-    }
-    
     .footel {
-        flex-direction: column;
+        flex-direction: row;
         align-items: center;
-        text-align: center;
+        text-align: left;
+        gap: 8px;
     }
-    
+
+    .footel img {
+        width: 24px;
+        padding-right: 0;
+    }
+
     .footel p {
-        font-size: 18px;
+        font-size: 15px;
+        line-height: 1.2;
     }
     
     .modal {

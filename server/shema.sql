@@ -94,3 +94,7 @@ DROP TRIGGER IF EXISTS trg_orders_status_history ON orders;
 CREATE TRIGGER trg_orders_status_history
     AFTER UPDATE ON orders
     FOR EACH ROW EXECUTE FUNCTION log_order_status();
+
+INSERT INTO reviews (author, text, is_visible) VALUES
+('Олеся Томина', 'Работают по безналичному расчёту. Всегда на связи. Вежливый персонал. Большой выбор товаров и сувенирной продукции. Делают гравировку на товаре.', TRUE),
+('Токарева Наталья', 'Давно работаем с этой фирмой. И хочется сказать слова благодарности! Работать с вами одно удовольствие! Сегодня забираем очередной крупный заказ, как всегда всё чётко, ясно, быстро! За сроки исполнения заказов отдельный респект!!! Огромное спасибо всей вашей команде!', TRUE);

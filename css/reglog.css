@@ -390,12 +390,25 @@ footer img:hover {
     }
 
     footer {
-        gap: 100px;
-        padding: 20px 30px;
+        gap: 60px;
+        padding: 16px 24px;
+    }
+
+    footer img {
+        width: 60px;
+    }
+
+    .footel {
+        gap: 10px;
+    }
+
+    .footel img {
+        width: 32px;
+        padding-right: 0;
     }
 
     .footel p {
-        font-size: 28px;
+        font-size: 22px;
     }
 }
 
@@ -461,20 +474,28 @@ footer img:hover {
     }
 
     footer {
-        gap: 40px;
-        padding: 16px 20px;
+        gap: 14px 24px;
+        padding: 14px 16px;
+        flex-wrap: wrap;
     }
 
     footer img {
-        width: 70px;
+        width: 48px;
+    }
+
+    .footel {
+        gap: 8px;
+        margin-bottom: 0;
     }
 
     .footel img {
-        width: 40px;
+        width: 26px;
+        padding-right: 0;
     }
 
     .footel p {
-        font-size: 20px;
+        font-size: 17px;
+        line-height: 1.25;
     }
 
     .notification {
@@ -554,18 +575,31 @@ footer img:hover {
 
     footer {
         flex-direction: column;
-        gap: 20px;
         align-items: center;
+        gap: 10px;
+        padding: 12px 12px;
+    }
+
+    footer img {
+        width: 40px;
     }
 
     .footel {
-        flex-direction: column;
+        flex-direction: row;
         align-items: center;
-        text-align: center;
+        justify-content: center;
+        text-align: left;
+        gap: 8px;
+    }
+
+    .footel img {
+        width: 22px;
+        padding-right: 0;
     }
 
     .footel p {
-        font-size: 18px;
+        font-size: 15px;
+        line-height: 1.2;
     }
 
     .notification {
@@ -577,5 +611,24 @@ footer img:hover {
 
     .notificationclose {
         font-size: 20px;
+    }
+}
+
+@media (max-width: 360px) {
+    footer {
+        gap: 8px;
+        padding: 10px 10px;
+    }
+
+    footer img {
+        width: 36px;
+    }
+
+    .footel img {
+        width: 20px;
+    }
+
+    .footel p {
+        font-size: 13px;
     }
 }

@@ -15,7 +15,7 @@
             <ul>
                <li><a href="/html/main.html">Главная</a></li>
                <li><a href="/html/reg.html">Регистрация/Авторизация</a></li>
-                <li><a href="/html/account.html">Личный кабинет</a></li>
+               <li><a href="/html/account.html">Личный кабинет</a></li>
             </ul>
         </div>
         <div class="search">
@@ -25,7 +25,15 @@
             </button>
         </div>
     </header>
-    <div class="profile_grid">
+
+    <section class="profile">
+        <div class="profile_wrap">
+            <div class="profile_head">
+                <h2 class="profile_title">Личный кабинет</h2>
+                <button class="profile_logout" id="logoutBtn" type="button">Выйти</button>
+            </div>
+
+            <div class="profile_grid">
                 <div class="profile_card">
                     <h3 class="profile_card_title">Мои данные</h3>
                     <div class="profile_data">
@@ -51,11 +59,12 @@
                         </div>
                     </div>
                 </div>
+
                 <div class="profile_card">
                     <h3 class="profile_card_title">Статистика заказов</h3>
                     <div class="profile_stats">
                         <div class="profile_stat">
-                            <span class="profile_stat_num" id="statTotal">1</span>
+                            <span class="profile_stat_num" id="statTotal">0</span>
                             <span class="profile_stat_label">Всего</span>
                         </div>
                         <div class="profile_stat">
@@ -63,7 +72,7 @@
                             <span class="profile_stat_label">Отправлен</span>
                         </div>
                         <div class="profile_stat">
-                            <span class="profile_stat_num" id="statProgress">1</span>
+                            <span class="profile_stat_num" id="statProgress">0</span>
                             <span class="profile_stat_label">Делается</span>
                         </div>
                         <div class="profile_stat">
@@ -73,6 +82,7 @@
                     </div>
                 </div>
             </div>
+
             <div class="profile_card profile_orders_card">
                 <h3 class="profile_card_title">Мои заказы</h3>
 
@@ -83,28 +93,9 @@
                     <button class="profile_filter" data-filter="done">Готов</button>
                 </div>
 
-                <div class="profile_orders" id="ordersList">
-                    <div class="profile_order profile_order_progress">
-        <div>
-            <div class="profile_order_name">Сувенирная продукция</div>
-            <div class="profile_order_meta">Заказ №1</div>
-        </div>
-        <div class="profile_order_cell">
-            <span>Сложность</span>
-            Средняя
-        </div>
-        <div class="profile_order_cell">
-            <span>Кол-во</span>
-            1
-        </div>
-        <div class="profile_order_cell">
-            <span>Статус</span>
-            <span class="profile_status profile_status_progress">Делается</span>
-        </div>
-    </div>
-                </div>
+                <div class="profile_orders" id="ordersList"></div>
 
-                <p class="profile_empty" id="ordersEmpty">Заказов пока нет. Оформите первый на странице услуг.</p>
+                <a class="profile_empty" id="ordersEmpty" href="/html/main.html#catalog">Заказов пока нет. Оформите первый на странице услуг.</a>
             </div>
         </div>
     </section>

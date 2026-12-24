@@ -144,12 +144,13 @@ header img:hover {
 }
 .profile {
     flex: 1;
+    width: 100%;
     padding: 28px 20px;
     background: linear-gradient(180deg, rgba(122, 181, 214, 0.08) 0%, rgba(255, 255, 255, 0) 100%);
 }
 
 .profile_wrap {
-    max-width: 1100px;
+    max-width: 100%;
     margin: 0 auto;
     display: flex;
     flex-direction: column;
@@ -172,6 +173,7 @@ header img:hover {
 }
 
 .profile_logout {
+    flex: 0 0 auto;
     text-decoration: none;
     color: #ffffff;
     background: linear-gradient(135deg, #4C9CC8 0%, #30759C 100%);
@@ -408,6 +410,21 @@ header img:hover {
 .profile_empty_hidden {
     display: none;
 }
+
+.profile_logout_btn {
+    background: #c0392b;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    padding: 6px 14px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background 0.2s;
+}
+.profile_logout_btn:hover {
+    background: #a5281b;
+}
+
 footer {
     background: linear-gradient(135deg, #4C9CC8 0%, #3d8ab5 100%);
     display: flex;
@@ -600,20 +617,28 @@ footer img:hover {
     }
 
     footer {
-        gap: 36px;
-        padding: 12px 18px;
+        gap: 24px;
+        padding: 14px 16px;
+        flex-wrap: wrap;
     }
 
     footer img {
-        width: 52px;
+        width: 54px;
+    }
+
+    .footel {
+        gap: 10px;
+        margin-bottom: 0;
     }
 
     .footel img {
-        width: 30px;
+        width: 28px;
+        padding-right: 6px;
     }
 
     .footel p {
-        font-size: 17px;
+        font-size: 18px;
+        line-height: 1.25;
     }
 
     .notification {
@@ -698,18 +723,20 @@ footer img:hover {
     }
 
     .footel {
-        flex-direction: column;
+        flex-direction: row;
         align-items: center;
-        text-align: center;
-        gap: 6px;
+        text-align: left;
+        gap: 8px;
+    }
+
+    .footel img {
+        width: 24px;
+        padding-right: 0;
     }
 
     .footel p {
         font-size: 15px;
-    }
-
-    footer img {
-        width: 44px;
+        line-height: 1.2;
     }
 
     .notification {
